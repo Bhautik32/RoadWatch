@@ -1,0 +1,7 @@
+torch==2.12.1
+torchvision==0.27.1
+ultralytics==8.4.226
+bcrypt==5.0.0
+streamlit==1.57.0
+pandas==2.3.3
+Pillow==12.1.0
