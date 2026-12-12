@@ -1,5 +1,11 @@
 # RoadWatch
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-YOLO-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+[![Kaggle](https://img.shields.io/badge/Trained_on-Kaggle_Notebooks-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code)
+
 An AI-powered road damage reporting and administration portal built with
 **Python**, **Streamlit**, **SQLite**, and **Ultralytics YOLO**.
 
@@ -7,6 +13,28 @@ Citizens can upload or capture road images, run automated damage detection,
 submit reports with location and condition details, and track ticket status.
 Administrators can review all reports, inspect AI-annotated images, analyze
 damage trends, and update ticket progress.
+
+## Table of Contents
+
+- [Features](#features)
+  - [Citizen Portal](#citizen-portal)
+  - [Admin Portal](#admin-portal)
+  - [AI Damage Detection](#ai-damage-detection)
+- [Technology Stack](#technology-stack)
+- [Project Structure](#project-structure)
+- [Installation](#installation)
+  - [Prerequisites](#prerequisites)
+  - [Clone the Repository](#1-clone-the-repository)
+  - [Create and Activate a Virtual Environment](#2-create-and-activate-a-virtual-environment)
+  - [Install Dependencies](#3-install-dependencies)
+  - [Run the Application](#4-run-the-application)
+- [Default Administrator](#default-administrator)
+- [Application Workflow](#application-workflow)
+- [Data Storage](#data-storage)
+- [Command-Line Prediction](#command-line-prediction)
+- [Privacy and Security](#privacy-and-security)
+- [Future Enhancements](#future-enhancements)
+- [Author](#author)
 
 ## Features
 
